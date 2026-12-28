@@ -102,4 +102,8 @@ Total records: 0 | Generated on 2026-12-27
 
 I used **Gemini** during this assignment to help explain object-oriented programming concepts in PHP (encapsulation, inheritance, polymorphism, and abstraction), guide me through downloading and setting up PHP and GitHub on Windows, and help troubleshoot error messages. I reviewed, ran, and tested every file myself to ensure I understand how the code works.
 
+- [x] Repository verified public
+- [x] Outputs and README answers included
+- [x] ZIP checked before Sakai upload
+
 
